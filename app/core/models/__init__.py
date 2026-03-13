@@ -2,8 +2,11 @@ __all__ = (
     "db_helper",
     "Base",
     "Author",
+    "Post",
 )
 
-from .author import Author
 from .db_helper import db_helper
 from .base import Base
+
+from .post import Post
+from .author import Author
