@@ -21,7 +21,7 @@ class PostCreateReq(PostBaseWithRelations):
 
 
 class PostCreateDB(PostCreateReq):
-    ...
+    model_config = ConfigDict(from_attributes=True)
 
 
 class PostUpdateBase(BaseModel):

@@ -18,7 +18,7 @@ class AuthorCreateReq(AuthorBase):
 
 
 class AuthorCreateDB(AuthorCreateReq):
-    ...
+    model_config = ConfigDict(from_attributes=True)
 
 
 class AuthorUpdateBase(BaseModel):
